@@ -1,0 +1,2 @@
+# Bloqueia acesso direto via navegador: estes arquivos só são incluídos pelo PHP.
+Require all denied
