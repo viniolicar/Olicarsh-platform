@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tesouro Selic — Renda Fixa · Olicarsh</title>
+    <meta name="description" content="Título público pós-fixado (LFT): Título do governo que acompanha a taxa Selic. É considerado o investimento de menor risco do país.">
+    <meta name="theme-color" content="#071C16">
+    <meta property="og:title" content="Tesouro Selic — Renda Fixa · Olicarsh">
+    <meta property="og:description" content="Título público pós-fixado (LFT): Título do governo que acompanha a taxa Selic. É considerado o investimento de menor risco do país.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg?v=1795808557">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+
+    <link rel="stylesheet" href="assets/css/style.css?v=1795809671">
+    <link rel="stylesheet" href="assets/css/components.css?v=1795810395">
+        <link rel="stylesheet" href="assets/css/detail.css?v=1795810467">
+        <link rel="stylesheet" href="assets/css/pages/renda-fixa.css?v=1795810037">
+        <link rel="stylesheet" href="assets/css/responsive.css?v=1795809092">
+
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="renda-fixa">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header" data-header>
+    <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+            <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om88ae27b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om88ae27a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om88ae27b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om88ae27b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om88ae27b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om88ae27a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>            <span class="brand-word">olica<span>rsh</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+                        <a class="nav__link" href="index.html">Início</a>
+                        <a class="nav__link is-active" href="renda-fixa.html" aria-current="page">Renda Fixa</a>
+                        <a class="nav__link" href="renda-variavel.html">Renda Variável</a>
+                        <a class="nav__link" href="criptomoedas.html">Criptomoedas</a>
+                        <a class="nav__link" href="calculadora.html">Calculadora</a>
+                        <a class="nav__link" href="aprenda.html">Aprenda</a>
+                        <a class="nav__link" href="mercado.html">Mercado</a>
+                    </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--primary btn--sm site-header__cta" href="index.html#simulador">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
+                <span class="icon-open"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span>
+                <span class="icon-close"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal (móvel)" data-mobile-nav>
+        <a class="mobile-nav__link" href="index.html">
+        Início <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link is-active" href="renda-fixa.html" aria-current="page">
+        Renda Fixa <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="renda-variavel.html">
+        Renda Variável <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="criptomoedas.html">
+        Criptomoedas <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="calculadora.html">
+        Calculadora <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="aprenda.html">
+        Aprenda <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="mercado.html">
+        Mercado <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="btn btn--primary btn--lg mobile-nav__cta" href="index.html#simulador"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular rendimentos</a>
+    <p class="mobile-nav__note">Conteúdo educativo. O Olicarsh não é corretora e não recomenda investimentos.</p>
+</nav>
+
+<main id="conteudo">
+
+<!-- ============================== CABEÇALHO DO PRODUTO ============================== -->
+<section class="page-hero product-hero">
+    <div class="container product-hero__grid">
+        <div>
+            <nav class="breadcrumb" aria-label="Você está em">
+                <a href="index.html">Início</a> <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>                <a href="renda-fixa.html">Renda Fixa</a> <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>                <span aria-current="page">Tesouro Selic</span>
+            </nav>
+
+            <div class="product-hero__title-row">
+                <span class="icon-box product-hero__icon"><svg class="icon icon--lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></svg></span>
+                <div>
+                    <span class="eyebrow">Título público</span>
+                    <h1 class="product-hero__title">Tesouro Selic</h1>
+                </div>
+            </div>
+            <p class="product-hero__full">Título público pós-fixado (LFT)</p>
+            <p class="page-hero__lead">Título do governo que acompanha a taxa Selic. É considerado o investimento de menor risco do país.</p>
+
+            <div class="product-hero__tags">
+                                    <span class="tag tag--default">Pós-fixado</span>                                <span class="tag tag--default">IR regressivo + IOF</span>            </div>
+        </div>
+
+        <aside class="fact-sheet" aria-label="Ficha rápida">
+            <h2 class="fact-sheet__title">Ficha rápida</h2>
+            <dl>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg> Rentabilidade</dt><dd>Pós-fixado (Selic)</dd></div>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> Risco</dt><dd><span class="risk risk--1" title="Risco: Muito baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Muito baixo</span></span></dd></div>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg> Liquidez</dt><dd>Diária</dd></div>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Prazo</dt><dd>Cerca de 2 a 6 anos</dd></div>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> Imposto</dt><dd>IR regressivo + IOF</dd></div>
+                <div><dt><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Garantia</dt><dd class="text-accent">Tesouro Nacional</dd></div>
+            </dl>
+        </aside>
+    </div>
+</section>
+
+<!-- ============================== CONTEÚDO ============================== -->
+<div class="section section--tight">
+    <div class="container product-layout">
+
+        <aside class="toc" aria-label="Nesta página">
+            <span class="toc__title">Nesta página</span>
+            <ol class="toc__list" data-toc>
+                                <li><a href="#o-que-e"><span class="num">01</span>O que é?</a></li>
+                                <li><a href="#como-funciona"><span class="num">02</span>Como funciona?</a></li>
+                                <li><a href="#como-rende"><span class="num">03</span>Como rende?</a></li>
+                                <li><a href="#exemplo"><span class="num">04</span>Exemplo prático</a></li>
+                                <li><a href="#vantagens"><span class="num">05</span>Vantagens</a></li>
+                                <li><a href="#desvantagens"><span class="num">06</span>Desvantagens</a></li>
+                                <li><a href="#riscos"><span class="num">07</span>Riscos</a></li>
+                                <li><a href="#liquidez"><span class="num">08</span>Liquidez</a></li>
+                                <li><a href="#prazo"><span class="num">09</span>Prazo de vencimento</a></li>
+                                <li><a href="#tributacao"><span class="num">10</span>Tributação</a></li>
+                                <li><a href="#fgc"><span class="num">11</span>Possui proteção do FGC?</a></li>
+                                <li><a href="#perfil"><span class="num">12</span>Para qual perfil faz sentido?</a></li>
+                            </ol>
+        </aside>
+
+        <article class="product-body">
+
+                        <section class="doc-section" id="o-que-e" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">01</span>O que é?</h2>
+                <p class="doc-section__text">O Tesouro Selic é um título público: ao comprá-lo, você empresta dinheiro ao governo federal. Ele é negociado pelo programa Tesouro Direto e é considerado o investimento mais seguro do Brasil, porque o risco é o do próprio governo.</p>
+            </section>
+                        <section class="doc-section" id="como-funciona" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">02</span>Como funciona?</h2>
+                <p class="doc-section__text">Você compra o título pelo Tesouro Direto, por meio de uma corretora ou banco habilitado, com valores a partir de cerca de R$ 30. O Tesouro Nacional recompra os títulos diariamente, então você pode vender quando quiser.</p>
+            </section>
+                        <section class="doc-section" id="como-rende" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">03</span>Como rende?</h2>
+                <p class="doc-section__text">Acompanha a taxa Selic, a taxa básica de juros da economia. Ao comprar, pode haver um pequeno ágio ou deságio, mas como a variação diária é mínima ele é o título público mais estável.</p>
+            </section>
+            
+            <!-- Exemplo prático -->
+            <section class="doc-section" id="exemplo" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">04</span>Exemplo prático</h2>
+                <div class="example">
+                    <div class="example__head">
+                        <p>Eduarda guarda R$ 10.000 da sua reserva de emergência no Tesouro Selic e vende após 1 ano. Para o exemplo, consideramos uma Selic hipotética e constante de 10% ao ano.</p>
+                        <span class="tag tag--warning">Taxas hipotéticas</span>                    </div>
+
+                    <dl class="example__grid">
+                        <div><dt>Valor investido</dt><dd class="num">R$ 10.000,00</dd></div>
+                        <div><dt>Prazo</dt><dd class="num">1 ano</dd></div>
+                        <div><dt>Taxa anual usada</dt><dd class="num">10% a.a.</dd></div>
+                        <div><dt>Rendimento bruto</dt><dd class="num">R$ 1.000,00</dd></div>
+                        <div>
+                            <dt>Imposto de renda (17,5%)</dt>
+                            <dd class="num">− R$ 175,00</dd>
+                        </div>
+                        <div><dt>Rendimento líquido</dt><dd class="num text-accent">R$ 825,00</dd></div>
+                    </dl>
+
+                    <div class="example__total">
+                        <span>Valor final líquido</span>
+                        <strong class="num">R$ 10.825,00</strong>
+                    </div>
+
+                    <p class="example__note"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> <span>Com 365 dias, a alíquota de IR é de 17,5%. Investimentos de até R$ 10 mil no Tesouro Selic são isentos da taxa de custódia da B3. Cálculo: rendimento bruto = valor × ((1 + taxa)<sup>anos</sup> − 1).</span></p>
+                </div>
+            </section>
+
+            <!-- Vantagens e desvantagens -->
+            <div class="pros-cons">
+                <section class="doc-section pros-cons__col pros-cons__col--pros" id="vantagens" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">05</span>Vantagens</h2>
+                    <ul>
+                        <li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Menor risco de crédito do país, com garantia do Tesouro Nacional.</li><li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Liquidez diária com oscilação mínima, ideal para a reserva de emergência.</li><li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Aplicação mínima baixa, a partir de cerca de R$ 30.</li><li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Se os juros sobem, o rendimento sobe junto.</li>                    </ul>
+                </section>
+                <section class="doc-section pros-cons__col pros-cons__col--cons" id="desvantagens" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">06</span>Desvantagens</h2>
+                    <ul>
+                        <li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Imposto de renda regressivo, alto em prazos curtos.</li><li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Taxa de custódia da B3 de 0,20% ao ano sobre o valor que passar de R$ 10 mil.</li><li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Se os juros caem, o rendimento cai junto.</li>                    </ul>
+                </section>
+            </div>
+
+            <!-- Riscos -->
+            <section class="doc-section" id="riscos" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">07</span>Riscos</h2>
+                <div class="risk-list">
+                                        <div class="risk-item">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>                        <div>
+                            <h3>Risco soberano</h3>
+                            <p>O risco é o de o governo federal não pagar sua dívida, considerado o mais baixo do país.</p>
+                        </div>
+                    </div>
+                                        <div class="risk-item">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>                        <div>
+                            <h3>Oscilação mínima</h3>
+                            <p>Pequenas variações de preço podem ocorrer, especialmente nos primeiros dias, mas tendem a ser insignificantes.</p>
+                        </div>
+                    </div>
+                                    </div>
+            </section>
+
+            <!-- Regras do produto -->
+            <div class="rules-grid">
+                                <section class="doc-section rule-card" id="liquidez" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">08</span>Liquidez</h2>
+                    <p class="rule-card__value"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg> Diária</p>
+                    <p class="doc-section__text">Diária. O Tesouro Nacional recompra o título em todos os dias úteis, e o dinheiro costuma cair no mesmo dia ou no dia útil seguinte, conforme o horário da venda.</p>
+                </section>
+                                <section class="doc-section rule-card" id="prazo" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">09</span>Prazo de vencimento</h2>
+                    <p class="rule-card__value"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Cerca de 2 a 6 anos</p>
+                    <p class="doc-section__text">Cada título tem uma data de vencimento, normalmente de 2 a 6 anos. Você não precisa esperar o vencimento para vender.</p>
+                </section>
+                                <section class="doc-section rule-card" id="tributacao" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">10</span>Tributação</h2>
+                    <p class="rule-card__value"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> IR regressivo + IOF</p>
+                    <p class="doc-section__text">Imposto de renda pela tabela regressiva, de 22,5% a 15%, retido na fonte. IOF sobre o rendimento em vendas antes de 30 dias.</p>
+                </section>
+                                <section class="doc-section rule-card" id="fgc" data-section>
+                    <h2 class="doc-section__title"><span class="doc-section__num num">11</span>Possui proteção do FGC?</h2>
+                    <p class="rule-card__value text-warning"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Não</p>
+                    <p class="doc-section__text">Não. Títulos públicos não são cobertos pelo FGC porque a garantia é do próprio Tesouro Nacional, considerada mais forte.</p>
+                </section>
+                            </div>
+
+            <!-- Perfil -->
+            <section class="doc-section profile" id="perfil" data-section>
+                <h2 class="doc-section__title"><span class="doc-section__num num">12</span>Para qual perfil pode fazer sentido?</h2>
+                <p class="doc-section__text">Pode fazer sentido para a reserva de emergência, para quem está dando os primeiros passos e para qualquer objetivo de curto prazo que precise de segurança e liquidez.</p>
+                <p class="profile__disclaimer"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Conteúdo educativo, não é recomendação de investimento.</p>
+            </section>
+
+            <!-- Anterior / próximo -->
+            <nav class="pager" aria-label="Outros produtos">
+                                <a class="pager__link" href="renda-fixa-lc.html">
+                    <span>Anterior</span><strong>LC</strong>
+                </a>
+                                                <a class="pager__link pager__link--next" href="renda-fixa-tesouro-ipca.html">
+                    <span>Próximo</span><strong>Tesouro IPCA+</strong>
+                </a>
+                            </nav>
+        </article>
+    </div>
+</div>
+
+<!-- ============================== RELACIONADOS ============================== -->
+<section class="section section--alt section--tight" aria-labelledby="relacionados-title">
+    <div class="container">
+        <div class="section-row">
+            <header class="section-head">
+                <span class="eyebrow">Continue explorando</span>
+                <h2 class="section-title" id="relacionados-title">Outros produtos de renda fixa</h2>
+            </header>
+            <a class="link-arrow" href="renda-fixa.html#comparativo">Comparar todos <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="rf-grid rf-grid--3">
+            <article class="card card--link rf-card"
+         id="produto-tesouro-ipca"
+         data-product
+         data-issuer="governo"
+         data-returns="ipca"
+         data-tax="regressivo"
+         data-guarantee="tesouro">
+    <div class="rf-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span class="guarantee guarantee--tesouro">
+            <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>            Tesouro Nacional        </span>
+    </div>
+
+    <h3 class="rf-card__title">
+        <a href="renda-fixa-tesouro-ipca.html" class="rf-card__link">Tesouro IPCA+</a>
+    </h3>
+    <p class="rf-card__full">Título público · Tesouro Nacional</p>
+    <p class="rf-card__text">Título do governo que paga a inflação mais uma taxa fixa. Protege o poder de compra no longo prazo.</p>
+
+    <dl class="rf-card__facts">
+        <div><dt>Rentabilidade</dt><dd>IPCA + taxa fixa</dd></div>
+        <div><dt>Liquidez</dt><dd>Diária, com marcação a mercado</dd></div>
+        <div><dt>Imposto</dt><dd>IR regressivo + IOF</dd></div>
+        <div><dt>Risco</dt><dd><span class="risk risk--2" title="Risco: Baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Baixo</span></span></dd></div>
+    </dl>
+
+    <span class="link-arrow rf-card__more" aria-hidden="true">Ver detalhes <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rf-card"
+         id="produto-tesouro-prefixado"
+         data-product
+         data-issuer="governo"
+         data-returns="pre"
+         data-tax="regressivo"
+         data-guarantee="tesouro">
+    <div class="rf-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <span class="guarantee guarantee--tesouro">
+            <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>            Tesouro Nacional        </span>
+    </div>
+
+    <h3 class="rf-card__title">
+        <a href="renda-fixa-tesouro-prefixado.html" class="rf-card__link">Tesouro Prefixado</a>
+    </h3>
+    <p class="rf-card__full">Título público · Tesouro Nacional</p>
+    <p class="rf-card__text">Título do governo com taxa definida na compra. Você sabe quanto vai receber no vencimento.</p>
+
+    <dl class="rf-card__facts">
+        <div><dt>Rentabilidade</dt><dd>Prefixado</dd></div>
+        <div><dt>Liquidez</dt><dd>Diária, com marcação a mercado</dd></div>
+        <div><dt>Imposto</dt><dd>IR regressivo + IOF</dd></div>
+        <div><dt>Risco</dt><dd><span class="risk risk--2" title="Risco: Baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Baixo</span></span></dd></div>
+    </dl>
+
+    <span class="link-arrow rf-card__more" aria-hidden="true">Ver detalhes <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rf-card"
+         id="produto-cdb"
+         data-product
+         data-issuer="banco"
+         data-returns="pos pre ipca"
+         data-tax="regressivo"
+         data-guarantee="fgc">
+    <div class="rf-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></svg></span>
+        <span class="guarantee guarantee--fgc">
+            <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>            FGC até R$ 250 mil        </span>
+    </div>
+
+    <h3 class="rf-card__title">
+        <a href="renda-fixa-cdb.html" class="rf-card__link">CDB</a>
+    </h3>
+    <p class="rf-card__full">Título bancário · Bancos</p>
+    <p class="rf-card__text">Você empresta dinheiro a um banco e recebe juros por isso. É um dos investimentos mais populares da renda fixa.</p>
+
+    <dl class="rf-card__facts">
+        <div><dt>Rentabilidade</dt><dd>Pós, pré ou híbrido</dd></div>
+        <div><dt>Liquidez</dt><dd>Diária ou no vencimento</dd></div>
+        <div><dt>Imposto</dt><dd>IR regressivo + IOF</dd></div>
+        <div><dt>Risco</dt><dd><span class="risk risk--2" title="Risco: Baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Baixo</span></span></dd></div>
+    </dl>
+
+    <span class="link-arrow rf-card__more" aria-hidden="true">Ver detalhes <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__grid">
+            <div class="site-footer__about">
+                <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+                    <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="omab33a5b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="omab33a5a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#omab33a5b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#omab33a5b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#omab33a5b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#omab33a5a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>                    <span class="brand-word">olica<span>rsh</span></span>
+                </a>
+                <p>Entenda o dinheiro. Construa seu futuro. Educação financeira, ferramentas de simulação e indicadores do mercado em um só lugar.</p>
+            </div>
+
+                        <div>
+                <h3 class="site-footer__title">Investimentos</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="renda-fixa.html">Renda Fixa</a></li>
+                                        <li><a href="renda-variavel.html">Renda Variável</a></li>
+                                        <li><a href="criptomoedas.html">Criptomoedas</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Ferramentas</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="calculadora.html">Calculadora de rendimentos</a></li>
+                                        <li><a href="mercado.html">Indicadores do mercado</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Aprender</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="aprenda.html">Biblioteca de conteúdos</a></li>
+                                        <li><a href="aprenda.html#iniciante">Trilha para iniciantes</a></li>
+                                    </ul>
+            </div>
+                    </div>
+
+        <p class="site-footer__disclaimer">
+            O Olicarsh é uma plataforma exclusivamente educacional e informativa. Não é instituição financeira nem corretora,
+            não recebe recursos de usuários e não executa operações. Os conteúdos e simulações não constituem recomendação
+            de investimento. Rentabilidade passada não é garantia de rentabilidade futura. Antes de investir, avalie seus
+            objetivos, seu perfil e consulte as informações oficiais de cada produto.
+        </p>
+
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 Olicarsh. Todos os direitos reservados.</span>
+            <span>Feito para quem quer entender o próprio dinheiro.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js?v=1795808558" defer></script>
+<script src="assets/js/detail.js?v=1795810048" defer></script>
+</body>
+</html>

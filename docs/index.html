@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Olicarsh — Entenda o dinheiro. Construa seu futuro.</title>
+    <meta name="description" content="Plataforma de educação financeira: aprenda a investir, compare investimentos, simule rendimentos e acompanhe indicadores do mercado.">
+    <meta name="theme-color" content="#071C16">
+    <meta property="og:title" content="Olicarsh — Entenda o dinheiro. Construa seu futuro.">
+    <meta property="og:description" content="Plataforma de educação financeira: aprenda a investir, compare investimentos, simule rendimentos e acompanhe indicadores do mercado.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg?v=1795808557">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+
+    <link rel="stylesheet" href="assets/css/style.css?v=1795809671">
+    <link rel="stylesheet" href="assets/css/components.css?v=1795810395">
+        <link rel="stylesheet" href="assets/css/pages/home.css?v=1795809551">
+        <link rel="stylesheet" href="assets/css/responsive.css?v=1795809092">
+
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header" data-header>
+    <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+            <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om64d2c6b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om64d2c6a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om64d2c6b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om64d2c6b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om64d2c6b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om64d2c6a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>            <span class="brand-word">olica<span>rsh</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+                        <a class="nav__link is-active" href="index.html" aria-current="page">Início</a>
+                        <a class="nav__link" href="renda-fixa.html">Renda Fixa</a>
+                        <a class="nav__link" href="renda-variavel.html">Renda Variável</a>
+                        <a class="nav__link" href="criptomoedas.html">Criptomoedas</a>
+                        <a class="nav__link" href="calculadora.html">Calculadora</a>
+                        <a class="nav__link" href="aprenda.html">Aprenda</a>
+                        <a class="nav__link" href="mercado.html">Mercado</a>
+                    </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--primary btn--sm site-header__cta" href="index.html#simulador">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
+                <span class="icon-open"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span>
+                <span class="icon-close"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal (móvel)" data-mobile-nav>
+        <a class="mobile-nav__link is-active" href="index.html" aria-current="page">
+        Início <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="renda-fixa.html">
+        Renda Fixa <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="renda-variavel.html">
+        Renda Variável <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="criptomoedas.html">
+        Criptomoedas <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="calculadora.html">
+        Calculadora <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="aprenda.html">
+        Aprenda <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="mercado.html">
+        Mercado <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="btn btn--primary btn--lg mobile-nav__cta" href="index.html#simulador"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular rendimentos</a>
+    <p class="mobile-nav__note">Conteúdo educativo. O Olicarsh não é corretora e não recomenda investimentos.</p>
+</nav>
+
+<main id="conteudo">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+    <div class="container hero__grid">
+        <div class="hero__content">
+            <span class="tag tag--accent hero__badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Educação financeira independente</span>
+            <h1 class="hero__title">Seu dinheiro merece um <span class="text-accent">futuro melhor.</span></h1>
+            <p class="hero__lead">Aprenda a investir, compare oportunidades e descubra o potencial do seu dinheiro.</p>
+
+            <div class="hero__actions">
+                <a class="btn btn--primary btn--lg" href="#explorar">Explorar investimentos <svg class="icon icon--move" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a class="btn btn--secondary btn--lg" href="#simulador"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular rendimentos</a>
+            </div>
+
+            <ul class="hero__trust">
+                <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Conteúdo didático e sem jargão</li>
+                <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Não vendemos investimentos</li>
+                <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Fontes sempre identificadas</li>
+            </ul>
+        </div>
+
+        <div class="hero__visual">
+            <div class="sim-preview"
+                 data-hero-sim
+                 data-initial="1000"
+                 data-monthly="500"
+                 data-rate="0.1"
+                 data-years="10">
+                <div class="sim-preview__head">
+                    <div>
+                        <span class="sim-preview__label">Patrimônio em 10 anos</span>
+                        <strong class="sim-preview__value num" data-out="balance">—</strong>
+                    </div>
+                    <span class="tag tag--muted">Exemplo ilustrativo</span>                </div>
+
+                <div class="sim-preview__stats">
+                    <div>
+                        <span><i class="sw sw--invested"></i>Total investido</span>
+                        <strong class="num" data-out="invested">—</strong>
+                    </div>
+                    <div>
+                        <span><i class="sw sw--balance"></i>Juros acumulados</span>
+                        <strong class="num text-accent" data-out="interest">—</strong>
+                    </div>
+                </div>
+
+                <div class="sim-preview__chart" data-chart></div>
+
+                <p class="sim-preview__note">
+                    <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>                    Hipótese: R$ 1.000 iniciais + R$ 500/mês
+                    a 10% a.a., valores brutos. Não é projeção de rentabilidade.
+                </p>
+            </div>
+
+            <div class="hero__float" aria-hidden="true">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span>
+                <div>
+                    <strong class="num" data-out="share">—</strong>
+                    <span>do patrimônio veio dos juros</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== INDICADORES ============================== -->
+<section class="section section--tight indicators" id="indicadores" aria-labelledby="indicadores-title">
+    <div class="container">
+        <div class="section-row">
+            <header class="section-head">
+                <span class="eyebrow">Mercado</span>
+                <h2 class="section-title" id="indicadores-title">Indicadores do mercado</h2>
+            </header>
+            <a class="link-arrow" href="mercado.html">Ver página de mercado <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="indicator-grid">
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">Taxa Selic</h3>
+                        <span class="indicator__hint">Meta definida pelo Copom</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>% a.a.</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: Banco Central do Brasil</span>
+                    <span class="indicator__freq">Atualizada nas reuniões do Copom</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">CDI</h3>
+                        <span class="indicator__hint">Taxa anualizada, base 252</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>% a.a.</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: Banco Central do Brasil</span>
+                    <span class="indicator__freq">Diária</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">IPCA</h3>
+                        <span class="indicator__hint">Inflação em 12 meses</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>% 12 meses</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: IBGE</span>
+                    <span class="indicator__freq">Mensal</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">Dólar</h3>
+                        <span class="indicator__hint">PTAX de venda</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>R$ / US$</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: Banco Central do Brasil</span>
+                    <span class="indicator__freq">Diária</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">Ibovespa</h3>
+                        <span class="indicator__hint">Principal índice de ações da B3</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>pontos</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: B3</span>
+                    <span class="indicator__freq">Durante o pregão</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">IFIX</h3>
+                        <span class="indicator__hint">Índice de fundos imobiliários</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>pontos</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: B3</span>
+                    <span class="indicator__freq">Durante o pregão</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">Bitcoin</h3>
+                        <span class="indicator__hint">BTC cotado em reais</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>R$</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: CoinGecko</span>
+                    <span class="indicator__freq">24 horas por dia</span>
+                </footer>
+            </article>
+                        <article class="indicator reveal">
+                <div class="indicator__head">
+                    <span class="indicator__icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg></span>
+                    <div>
+                        <h3 class="indicator__name">Ethereum</h3>
+                        <span class="indicator__hint">ETH cotado em reais</span>
+                    </div>
+                </div>
+
+                                <p class="indicator__value indicator__value--empty"><span aria-hidden="true">—</span> <small>R$</small><span class="sr-only">Valor indisponível</span></p>
+                <p class="indicator__meta"><span class="status-dot status-dot--pending"></span> Integração pendente</p>
+                
+                <footer class="indicator__foot">
+                    <span>Fonte: CoinGecko</span>
+                    <span class="indicator__freq">24 horas por dia</span>
+                </footer>
+            </article>
+                    </div>
+
+        <div class="notice indicators__notice">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></svg>            <p><strong>Nenhum valor é inventado.</strong> Os indicadores ainda não estão conectados às fontes oficiais
+            (Banco Central, IBGE, B3 e CoinGecko). Quando a integração estiver ativa, cada card exibirá o valor,
+            a data e o horário da última atualização.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== ACESSO RÁPIDO ============================== -->
+<section class="section section--alt" id="explorar" aria-labelledby="explorar-title">
+    <div class="container">
+        <header class="section-head">
+            <span class="eyebrow">Explore</span>
+            <h2 class="section-title" id="explorar-title">Tudo o que você precisa para começar a investir</h2>
+            <p class="section-lead">Escolha um caminho. Cada área explica os produtos com clareza, mostra riscos e ajuda você a comparar antes de decidir.</p>
+        </header>
+
+        <div class="quick-grid">
+                        <a class="card card--link quick-card reveal quick-card--wide" href="renda-fixa.html">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></svg></span>
+                <h3 class="quick-card__title">Renda Fixa</h3>
+                <p class="quick-card__text">CDB, LCI, LCA, Tesouro Direto e debêntures explicados do jeito certo: rentabilidade, liquidez, impostos e FGC.</p>
+                <ul class="quick-card__topics">
+                                        <li><span class="tag tag--default">CDB</span></li>
+                                        <li><span class="tag tag--default">Tesouro Selic</span></li>
+                                        <li><span class="tag tag--default">LCI e LCA</span></li>
+                                    </ul>
+                <span class="quick-card__arrow" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+                        <a class="card card--link quick-card reveal quick-card--wide" href="renda-variavel.html">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+                <h3 class="quick-card__title">Renda Variável</h3>
+                <p class="quick-card__text">Ações, fundos imobiliários, ETFs, BDRs e REITs: como funcionam, como geram retorno e quais riscos envolvem.</p>
+                <ul class="quick-card__topics">
+                                        <li><span class="tag tag--default">Ações</span></li>
+                                        <li><span class="tag tag--default">FIIs</span></li>
+                                        <li><span class="tag tag--default">ETFs</span></li>
+                                    </ul>
+                <span class="quick-card__arrow" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+                        <a class="card card--link quick-card reveal" href="criptomoedas.html">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727"/></svg></span>
+                <h3 class="quick-card__title">Criptomoedas</h3>
+                <p class="quick-card__text">Blockchain, Bitcoin, Ethereum, stablecoins e carteiras digitais, com atenção especial a segurança e golpes.</p>
+                <ul class="quick-card__topics">
+                                        <li><span class="tag tag--default">Bitcoin</span></li>
+                                        <li><span class="tag tag--default">Ethereum</span></li>
+                                        <li><span class="tag tag--default">Segurança</span></li>
+                                    </ul>
+                <span class="quick-card__arrow" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+                        <a class="card card--link quick-card reveal" href="calculadora.html">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
+                <h3 class="quick-card__title">Calculadora</h3>
+                <p class="quick-card__text">Simule juros compostos, CDB, LCI, LCA e títulos do Tesouro considerando aportes, IR e prazo.</p>
+                <ul class="quick-card__topics">
+                                        <li><span class="tag tag--default">Juros compostos</span></li>
+                                        <li><span class="tag tag--default">Comparador</span></li>
+                                        <li><span class="tag tag--default">IR regressivo</span></li>
+                                    </ul>
+                <span class="quick-card__arrow" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+                        <a class="card card--link quick-card reveal" href="aprenda.html">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
+                <h3 class="quick-card__title">Educação Financeira</h3>
+                <p class="quick-card__text">Trilhas do iniciante ao avançado: inflação, Selic, diversificação, alocação de ativos e muito mais.</p>
+                <ul class="quick-card__topics">
+                                        <li><span class="tag tag--default">Iniciante</span></li>
+                                        <li><span class="tag tag--default">Intermediário</span></li>
+                                        <li><span class="tag tag--default">Avançado</span></li>
+                                    </ul>
+                <span class="quick-card__arrow" aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+            </a>
+                    </div>
+    </div>
+</section>
+
+<!-- ============================== MAIS PESQUISADOS ============================== -->
+<section class="section" id="investimentos" aria-labelledby="investimentos-title">
+    <div class="container">
+        <div class="section-row">
+            <header class="section-head">
+                <span class="eyebrow">Investimentos</span>
+                <h2 class="section-title" id="investimentos-title">Investimentos mais pesquisados</h2>
+                <p class="section-lead">Os produtos que mais aparecem nas dúvidas de quem está começando, lado a lado.</p>
+            </header>
+        </div>
+
+        <div class="data-table-wrap reveal">
+            <table class="data-table invest-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Investimento</th>
+                        <th scope="col">Categoria</th>
+                        <th scope="col">Rentabilidade</th>
+                        <th scope="col">Risco</th>
+                        <th scope="col">Liquidez</th>
+                        <th scope="col">Tributação</th>
+                        <th scope="col">FGC</th>
+                        <th scope="col"><span class="sr-only">Detalhes</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="renda-fixa-cdb.html">
+                                <strong>CDB</strong>
+                                <span>Certificado de Depósito Bancário</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Renda Fixa</span></td>
+                        <td data-label="Rentabilidade">Pós, pré ou híbrido</td>
+                        <td data-label="Risco"><span class="risk risk--2" title="Risco: Baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Baixo</span></span></td>
+                        <td data-label="Liquidez">Diária ou no vencimento</td>
+                        <td data-label="Tributação">IR regressivo</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--yes"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Sim</span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="renda-fixa-cdb.html" aria-label="Ver detalhes de CDB"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="renda-fixa-tesouro-selic.html">
+                                <strong>Tesouro Selic</strong>
+                                <span>Título público pós-fixado</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Renda Fixa</span></td>
+                        <td data-label="Rentabilidade">Pós-fixado (Selic)</td>
+                        <td data-label="Risco"><span class="risk risk--1" title="Risco: Muito baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Muito baixo</span></span></td>
+                        <td data-label="Liquidez">Diária</td>
+                        <td data-label="Tributação">IR regressivo</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--other">Não <small>Garantia do Tesouro Nacional</small></span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="renda-fixa-tesouro-selic.html" aria-label="Ver detalhes de Tesouro Selic"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="renda-fixa-lci.html">
+                                <strong>LCI e LCA</strong>
+                                <span>Letras de Crédito Imobiliário e do Agronegócio</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Renda Fixa</span></td>
+                        <td data-label="Rentabilidade">Pós, pré ou híbrido</td>
+                        <td data-label="Risco"><span class="risk risk--2" title="Risco: Baixo"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Baixo</span></span></td>
+                        <td data-label="Liquidez">Após carência mínima</td>
+                        <td data-label="Tributação">Isento de IR (PF)</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--yes"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Sim</span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="renda-fixa-lci.html" aria-label="Ver detalhes de LCI e LCA"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="renda-variavel-fiis.html">
+                                <strong>Fundos Imobiliários</strong>
+                                <span>FIIs negociados na B3</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Renda Variável</span></td>
+                        <td data-label="Rentabilidade">Rendimentos + variação de cotas</td>
+                        <td data-label="Risco"><span class="risk risk--3" title="Risco: Médio"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Médio</span></span></td>
+                        <td data-label="Liquidez">Venda em bolsa (D+2)</td>
+                        <td data-label="Tributação">Regras próprias</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--no">Não</span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="renda-variavel-fiis.html" aria-label="Ver detalhes de Fundos Imobiliários"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="renda-variavel-acoes.html">
+                                <strong>Ações</strong>
+                                <span>Participação em empresas listadas</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Renda Variável</span></td>
+                        <td data-label="Rentabilidade">Dividendos + valorização</td>
+                        <td data-label="Risco"><span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span></td>
+                        <td data-label="Liquidez">Venda em bolsa (D+2)</td>
+                        <td data-label="Tributação">IR sobre ganho de capital</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--no">Não</span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="renda-variavel-acoes.html" aria-label="Ver detalhes de Ações"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Investimento">
+                            <a class="invest-table__name" href="criptomoedas.html">
+                                <strong>Bitcoin</strong>
+                                <span>Criptoativo descentralizado</span>
+                            </a>
+                        </td>
+                        <td data-label="Categoria"><span class="tag tag--default">Criptomoedas</span></td>
+                        <td data-label="Rentabilidade">Variação de preço</td>
+                        <td data-label="Risco"><span class="risk risk--5" title="Risco: Muito alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span></span><span class="risk__label">Muito alto</span></span></td>
+                        <td data-label="Liquidez">Negociação 24/7</td>
+                        <td data-label="Tributação">IR sobre ganho de capital</td>
+                        <td data-label="FGC">
+                                                            <span class="fgc fgc--no">Não</span>
+                                                    </td>
+                        <td class="invest-table__go">
+                            <a href="criptomoedas.html" aria-label="Ver detalhes de Bitcoin"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+                        </td>
+                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+
+        <p class="table-footnote">
+            <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>            Seleção editorial com características gerais de cada modalidade. Condições como taxa, prazo, carência e liquidez
+            variam conforme o emissor e o título. Não é recomendação de investimento.
+        </p>
+    </div>
+</section>
+
+<!-- ============================== SIMULADOR EM DESTAQUE ============================== -->
+<section class="section section--alt" id="simulador" aria-labelledby="simulador-title">
+    <div class="container">
+        <div class="section-row">
+            <header class="section-head">
+                <span class="eyebrow">Calculadora em destaque</span>
+                <h2 class="section-title" id="simulador-title">Veja os juros compostos trabalhando por você</h2>
+                <p class="section-lead">Ajuste os valores e acompanhe, mês a mês, quanto do seu patrimônio vem do que você investiu e quanto vem dos juros.</p>
+            </header>
+            <a class="link-arrow" href="calculadora.html">Abrir calculadora completa <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <form class="calc reveal" data-mini-calc novalidate>
+            <div class="calc__inputs">
+                <div class="field">
+                    <label class="field__label" for="calc-initial">Valor inicial</label>
+                    <div class="input-group">
+                        <span class="input-group__affix">R$</span>
+                        <input id="calc-initial" name="initial" type="text" inputmode="decimal" value="5.000,00" autocomplete="off" data-money>
+                    </div>
+                    <span class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                    <label class="field__label" for="calc-monthly">Aporte mensal</label>
+                    <div class="input-group">
+                        <span class="input-group__affix">R$</span>
+                        <input id="calc-monthly" name="monthly" type="text" inputmode="decimal" value="300,00" autocomplete="off" data-money>
+                    </div>
+                    <span class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                    <label class="field__label" for="calc-rate">Rentabilidade anual <span class="field__hint" data-out="monthlyRate"></span></label>
+                    <div class="input-group">
+                        <input id="calc-rate" name="rate" type="text" inputmode="decimal" value="10" autocomplete="off">
+                        <span class="input-group__affix">% a.a.</span>
+                    </div>
+                    <span class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                    <label class="field__label" for="calc-years">Prazo <strong class="text-accent num" data-out="years">10 anos</strong></label>
+                    <input class="range" id="calc-years" name="years" type="range" min="1" max="40" step="1" value="10">
+                    <div class="range-scale"><span>1 ano</span><span>40 anos</span></div>
+                </div>
+
+                <p class="calc__assumptions">
+                    <svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>                    Taxa anual convertida em mensal equivalente, aportes no fim de cada mês e valores brutos,
+                    sem IR, IOF ou taxas. Na calculadora completa você simula cada investimento com suas regras de tributação.
+                </p>
+            </div>
+
+            <div class="calc__results" data-results aria-live="polite">
+                <div class="calc__summary">
+                    <div class="calc__main">
+                        <span>Patrimônio final estimado</span>
+                        <strong class="num" data-out="balance">—</strong>
+                    </div>
+                    <div class="calc__stat">
+                        <span><i class="sw sw--invested"></i>Total investido</span>
+                        <strong class="num" data-out="invested">—</strong>
+                    </div>
+                    <div class="calc__stat">
+                        <span><i class="sw sw--balance"></i>Juros acumulados</span>
+                        <strong class="num text-accent" data-out="interest">—</strong>
+                    </div>
+                    <div class="calc__stat">
+                        <span>Juros no patrimônio</span>
+                        <strong class="num" data-out="share">—</strong>
+                    </div>
+                </div>
+                <div class="calc__chart" data-chart></div>
+                <p class="calc__empty">Informe um valor inicial ou um aporte mensal para ver a simulação.</p>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- ============================== CONTEÚDOS ============================== -->
+<section class="section" id="conteudos" aria-labelledby="conteudos-title">
+    <div class="container">
+        <div class="section-row">
+            <header class="section-head">
+                <span class="eyebrow">Aprenda</span>
+                <h2 class="section-title" id="conteudos-title">Conteúdos educativos recentes</h2>
+                <p class="section-lead">Do primeiro investimento à alocação de ativos, com linguagem simples e exemplos práticos.</p>
+            </header>
+            <a class="link-arrow" href="aprenda.html">Ver biblioteca completa <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="content-grid">
+                        <a class="card card--link content-card reveal" href="aprenda.html#o-que-e-investir">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+                    <span class="tag tag--accent">Iniciante</span>                </div>
+                <span class="content-card__category">Fundamentos</span>
+                <h3 class="content-card__title">O que é investir?</h3>
+                <p class="content-card__text">Por que deixar o dinheiro parado faz você perder poder de compra e como o investimento resolve isso.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                        <a class="card card--link content-card reveal" href="aprenda.html#juros-compostos">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span>
+                    <span class="tag tag--accent">Iniciante</span>                </div>
+                <span class="content-card__category">Fundamentos</span>
+                <h3 class="content-card__title">O que são juros compostos?</h3>
+                <p class="content-card__text">Entenda o efeito &quot;juros sobre juros&quot; e por que o tempo é o maior aliado de quem investe.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                        <a class="card card--link content-card reveal" href="aprenda.html#o-que-e-cdi">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span>
+                    <span class="tag tag--accent">Iniciante</span>                </div>
+                <span class="content-card__category">Indicadores</span>
+                <h3 class="content-card__title">O que é CDI?</h3>
+                <p class="content-card__text">A taxa que serve de referência para boa parte da renda fixa e o que significa &quot;100% do CDI&quot;.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                        <a class="card card--link content-card reveal" href="aprenda.html#como-analisar-um-cdb">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+                    <span class="tag tag--default">Intermediário</span>                </div>
+                <span class="content-card__category">Renda Fixa</span>
+                <h3 class="content-card__title">Como analisar um CDB</h3>
+                <p class="content-card__text">Taxa, prazo, liquidez, emissor e FGC: o que observar antes de escolher entre duas ofertas.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                        <a class="card card--link content-card reveal" href="aprenda.html#como-analisar-fiis">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
+                    <span class="tag tag--default">Intermediário</span>                </div>
+                <span class="content-card__category">Renda Variável</span>
+                <h3 class="content-card__title">Como analisar FIIs</h3>
+                <p class="content-card__text">Vacância, P/VP, tipo de fundo e qualidade dos imóveis ou recebíveis que compõem a carteira.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                        <a class="card card--link content-card reveal" href="aprenda.html#marcacao-a-mercado">
+                <div class="content-card__top">
+                    <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+                    <span class="tag tag--warning">Avançado</span>                </div>
+                <span class="content-card__category">Renda Fixa</span>
+                <h3 class="content-card__title">Marcação a mercado</h3>
+                <p class="content-card__text">Por que um título &quot;seguro&quot; pode mostrar perda antes do vencimento e quando isso realmente importa.</p>
+                <span class="link-arrow">Ler conteúdo <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </a>
+                    </div>
+    </div>
+</section>
+
+<!-- ============================== PROPOSTA ============================== -->
+<section class="section section--alt" id="sobre" aria-labelledby="sobre-title">
+    <div class="container about">
+        <div class="about__intro">
+            <span class="eyebrow">Por que o Olicarsh</span>
+            <h2 class="section-title" id="sobre-title">Informação financeira clara, do jeito que deveria ser.</h2>
+            <p class="section-lead">O mercado financeiro costuma ser explicado com termos difíceis e letras miúdas. O Olicarsh reúne conteúdo didático, ferramentas de simulação e indicadores em um só lugar para você tomar decisões com mais segurança.</p>
+
+            <ul class="about__not">
+                <li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg> Não somos corretora</li>
+                <li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg> Não recebemos o seu dinheiro</li>
+                <li><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg> Não fazemos recomendações personalizadas</li>
+            </ul>
+        </div>
+
+        <div class="pillars">
+            <article class="pillar reveal">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
+                <div>
+                    <h3>Educação</h3>
+                    <p>Conteúdos organizados por nível, do iniciante ao avançado, com exemplos práticos e sem jargão desnecessário.</p>
+                </div>
+            </article>
+            <article class="pillar reveal">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
+                <div>
+                    <h3>Tecnologia</h3>
+                    <p>Simuladores que respeitam as regras de cada investimento: IR regressivo, isenções, IOF e liquidez.</p>
+                </div>
+            </article>
+            <article class="pillar reveal">
+                <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></span>
+                <div>
+                    <h3>Transparência</h3>
+                    <p>Fontes, datas e hipóteses sempre visíveis. Riscos explicados com a mesma clareza que os benefícios.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== CTA FINAL ============================== -->
+<section class="section section--tight">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div class="cta-band__mark" aria-hidden="true"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om926294b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om926294a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om926294b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om926294b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om926294b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om926294a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg></div>
+            <div class="cta-band__content">
+                <h2>Comece pelo básico. Evolua no seu ritmo.</h2>
+                <p>Entenda os fundamentos, compare produtos e simule antes de investir o primeiro real.</p>
+            </div>
+            <div class="cta-band__actions">
+                <a class="btn btn--primary btn--lg" href="aprenda.html">Começar a aprender <svg class="icon icon--move" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a class="btn btn--secondary btn--lg" href="#simulador">Simular rendimentos</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__grid">
+            <div class="site-footer__about">
+                <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+                    <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om2fd065b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om2fd065a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om2fd065b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om2fd065b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om2fd065b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om2fd065a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>                    <span class="brand-word">olica<span>rsh</span></span>
+                </a>
+                <p>Entenda o dinheiro. Construa seu futuro. Educação financeira, ferramentas de simulação e indicadores do mercado em um só lugar.</p>
+            </div>
+
+                        <div>
+                <h3 class="site-footer__title">Investimentos</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="renda-fixa.html">Renda Fixa</a></li>
+                                        <li><a href="renda-variavel.html">Renda Variável</a></li>
+                                        <li><a href="criptomoedas.html">Criptomoedas</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Ferramentas</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="calculadora.html">Calculadora de rendimentos</a></li>
+                                        <li><a href="mercado.html">Indicadores do mercado</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Aprender</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="aprenda.html">Biblioteca de conteúdos</a></li>
+                                        <li><a href="aprenda.html#iniciante">Trilha para iniciantes</a></li>
+                                    </ul>
+            </div>
+                    </div>
+
+        <p class="site-footer__disclaimer">
+            O Olicarsh é uma plataforma exclusivamente educacional e informativa. Não é instituição financeira nem corretora,
+            não recebe recursos de usuários e não executa operações. Os conteúdos e simulações não constituem recomendação
+            de investimento. Rentabilidade passada não é garantia de rentabilidade futura. Antes de investir, avalie seus
+            objetivos, seu perfil e consulte as informações oficiais de cada produto.
+        </p>
+
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 Olicarsh. Todos os direitos reservados.</span>
+            <span>Feito para quem quer entender o próprio dinheiro.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js?v=1795808558" defer></script>
+<script src="assets/js/finance.js?v=1795808620" defer></script>
+<script src="assets/js/charts.js?v=1795808983" defer></script>
+<script src="assets/js/home.js?v=1795808934" defer></script>
+</body>
+</html>

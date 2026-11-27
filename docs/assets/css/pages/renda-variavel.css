@@ -1,0 +1,92 @@
+/* ==========================================================================
+   OLICARSH — Renda Variável (visão geral). Páginas de categoria usam detail.css
+   ========================================================================== */
+
+/* ---------- Cabeçalho: fixa x variável ---------- */
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); margin-top: var(--sp-4); }
+.vs > div { padding: var(--sp-4); border-radius: var(--radius); background: var(--c-deep); border: 1px solid var(--c-border); }
+.vs__label { font-size: var(--fs-xs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-text-3); }
+.vs__label--accent { color: var(--c-emerald); }
+.vs p { margin-top: var(--sp-2); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.55; }
+.vs strong { color: var(--c-text); font-weight: 600; }
+.explainer__foot { display: flex; gap: var(--sp-2); margin-top: var(--sp-4); font-size: var(--fs-xs); color: var(--c-warning); line-height: 1.5; }
+.explainer__foot .icon { margin-top: 1px; }
+
+/* ---------- Conceitos ---------- */
+.concept-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
+.concept { padding: var(--sp-5); border-radius: var(--radius-lg); background: var(--c-surface); border: 1px solid var(--c-border); }
+.concept h3 { margin-top: var(--sp-4); font-size: var(--fs-md); }
+.concept p { margin-top: var(--sp-2); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.6; }
+
+/* ---------- Cards de categoria ---------- */
+.rv-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-4); }
+.rv-grid > .rv-card { grid-column: span 2; }
+.rv-grid > .rv-card:nth-child(-n + 2) { grid-column: span 3; }
+.rv-grid--3 > .rv-card,
+.rv-grid--3 > .rv-card:nth-child(-n + 2) { grid-column: span 2; }
+
+.rv-card { display: flex; flex-direction: column; padding: var(--sp-6) var(--sp-5); }
+.rv-card__head { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-3); }
+.rv-card__title { margin-top: var(--sp-5); font-size: var(--fs-lg); }
+.rv-card__full { margin-top: 0.15rem; font-size: var(--fs-xs); color: var(--c-text-3); }
+.rv-card__text { margin-top: var(--sp-3); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.6; max-width: 52ch; }
+.rv-card__facts { display: grid; gap: 0.5rem; margin: var(--sp-5) 0 0; padding-top: var(--sp-4); border-top: 1px solid var(--c-border); }
+.rv-card__facts div { display: flex; justify-content: space-between; gap: var(--sp-3); }
+.rv-card__facts dt { font-size: var(--fs-xs); color: var(--c-text-3); white-space: nowrap; }
+.rv-card__facts dd { margin: 0; font-size: var(--fs-xs); font-weight: 500; text-align: right; }
+.rv-card__more { margin-top: auto; padding-top: var(--sp-5); }
+
+/* ---------- Comparativo ---------- */
+.rv-table__name { display: grid; gap: 0.1rem; }
+.rv-table__name strong { color: var(--c-text); font-size: var(--fs-base); font-weight: 600; }
+.rv-table__name span { font-size: var(--fs-xs); color: var(--c-text-3); }
+.rv-table__name:hover strong { color: var(--c-emerald); }
+.rv-table th, .rv-table td { padding-inline: 1rem; }
+.rv-table th:first-child, .rv-table td:first-child { padding-left: 1.5rem; min-width: 220px; }
+
+/* ---------- Como investir ---------- */
+.how-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(2rem, 1rem + 3vw, 4rem); align-items: start; }
+.how-grid .section-head { margin-bottom: 0; }
+
+/* ---------- Impostos ---------- */
+.tax-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--sp-3); }
+.tax-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--sp-5);
+  border-radius: var(--radius-lg);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  transition: border-color var(--t), transform var(--t);
+}
+.tax-card:hover { border-color: var(--c-emerald-line); transform: translateY(-2px); }
+.tax-card__name { display: flex; align-items: center; gap: 0.45rem; font-family: var(--font-display); font-weight: 700; }
+.tax-card__name .icon { color: var(--c-emerald); }
+.tax-card dl { display: grid; gap: var(--sp-3); margin: var(--sp-4) 0 0; }
+.tax-card dt { font-size: var(--fs-xs); color: var(--c-text-3); }
+.tax-card dd { margin: 0.1rem 0 0; font-size: var(--fs-sm); color: var(--c-text); line-height: 1.45; }
+.rv-disclaimer { margin-top: var(--sp-6); }
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 1120px) {
+  .tax-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .concept-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rv-table th:first-child, .rv-table td:first-child { padding-left: 0; min-width: 0; }
+}
+@media (max-width: 960px) {
+  .rv-grid, .rv-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rv-grid > .rv-card,
+  .rv-grid > .rv-card:nth-child(-n + 2),
+  .rv-grid--3 > .rv-card,
+  .rv-grid--3 > .rv-card:nth-child(-n + 2) { grid-column: span 1; }
+  .rv-grid > .rv-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .how-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .tax-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .rv-grid, .rv-grid--3, .concept-grid, .tax-cards { grid-template-columns: minmax(0, 1fr); }
+  .rv-grid > .rv-card:last-child:nth-child(odd) { grid-column: auto; }
+  .vs { grid-template-columns: minmax(0, 1fr); }
+}

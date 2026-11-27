@@ -1,0 +1,180 @@
+/* ==========================================================================
+   OLICARSH — Renda Fixa (visão geral). Páginas de produto usam detail.css
+   ========================================================================== */
+
+
+/* ---------- Tipos de rentabilidade ---------- */
+.return-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); }
+.return-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--sp-5);
+  border-radius: var(--radius-lg);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+}
+.return-card h3 { margin-top: var(--sp-4); font-size: var(--fs-md); }
+.return-card p { margin-top: var(--sp-2); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.6; }
+.return-card__example {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--sp-3);
+  margin-top: auto;
+  padding-top: var(--sp-4);
+  border-top: 1px dashed var(--c-border-strong);
+  font-size: var(--fs-xs);
+  color: var(--c-text-3);
+}
+.return-card p { margin-bottom: var(--sp-5); }
+.return-card__example strong { font-size: var(--fs-sm); color: var(--c-mint); font-weight: 600; }
+
+/* ---------- Filtros ---------- */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-5) var(--sp-6);
+  padding: var(--sp-5);
+  border-radius: var(--radius-lg);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+}
+.filter-group { display: grid; gap: var(--sp-2); align-content: start; }
+.filter-group__label { font-size: var(--fs-xs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-text-3); }
+
+.filters__status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 38px;
+  margin: var(--sp-5) 0 var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--c-text-3);
+}
+.filters__status strong { color: var(--c-text); }
+
+/* ---------- Cards de produto ---------- */
+.rf-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
+.rf-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.rf-card { display: flex; flex-direction: column; padding: var(--sp-5); }
+.rf-card[hidden] { display: none; }
+.rf-card__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--sp-3); }
+.rf-card__title { margin-top: var(--sp-4); font-size: var(--fs-lg); }
+.rf-card__link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.rf-card__link:focus-visible { outline: none; }
+.rf-card:has(.rf-card__link:focus-visible) { outline: 2px solid var(--c-emerald); outline-offset: 3px; }
+.rf-card__full { margin-top: 0.15rem; font-size: var(--fs-xs); color: var(--c-text-3); }
+.rf-card__text { margin-top: var(--sp-3); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.55; }
+
+.rf-card__facts {
+  display: grid;
+  gap: 0.55rem;
+  margin: var(--sp-5) 0 0;
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--c-border);
+}
+.rf-card__facts div { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-3); }
+.rf-card__facts dt { font-size: var(--fs-xs); color: var(--c-text-3); }
+.rf-card__facts dd { margin: 0; font-size: var(--fs-xs); font-weight: 500; color: var(--c-text); text-align: right; }
+.rf-card__facts .risk { font-size: var(--fs-xs); }
+.rf-card__facts .risk__bar { width: 5px; height: 11px; }
+.rf-card__more { margin-top: auto; padding-top: var(--sp-5); }
+
+.guarantee {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.guarantee .icon { width: 0.8rem; height: 0.8rem; }
+.guarantee--fgc { background: var(--c-emerald-soft); color: var(--c-mint); }
+.guarantee--tesouro { background: rgba(141, 228, 181, 0.08); color: var(--c-mint); }
+.guarantee--none { background: var(--c-warning-soft); color: var(--c-warning); }
+
+/* ---------- Tabela comparativa ---------- */
+.rf-table__name { display: grid; gap: 0.1rem; }
+.rf-table__name strong { color: var(--c-text); font-size: var(--fs-base); font-weight: 600; }
+.rf-table__name span { font-size: var(--fs-xs); color: var(--c-text-3); }
+.rf-table__name:hover strong { color: var(--c-emerald); }
+.rf-table th, .rf-table td { padding-inline: 1rem; }
+.rf-table th:first-child, .rf-table td:first-child { padding-left: 1.5rem; min-width: 200px; }
+
+/* ---------- Impostos e FGC ---------- */
+.tax-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); }
+
+.ir-bars { display: grid; gap: var(--sp-3); margin-top: var(--sp-6); }
+.ir-bars li { display: grid; grid-template-columns: 9.5rem 1fr 3.5rem; align-items: center; gap: var(--sp-4); }
+.ir-bars__range { font-size: var(--fs-sm); color: var(--c-text-2); }
+.ir-bars__track { height: 8px; border-radius: 8px; background: rgba(242, 247, 244, 0.06); overflow: hidden; }
+.ir-bars__fill { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--c-emerald), var(--c-mint)); }
+.ir-bars__rate { text-align: right; font-size: var(--fs-md); }
+
+.panel__notes { display: grid; gap: var(--sp-3); margin-top: auto; padding-top: var(--sp-5); }
+.ir-bars + .panel__notes { margin-top: var(--sp-6); border-top: 1px solid var(--c-border); }
+.panel__notes p { display: flex; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--c-text-2); line-height: 1.55; }
+.panel__notes .icon { margin-top: 3px; color: var(--c-text-3); }
+.panel__notes strong { color: var(--c-text); font-weight: 600; }
+
+.fgc-limits { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4); margin-top: var(--sp-6); }
+.fgc-limits div { padding: var(--sp-4); border-radius: var(--radius); background: var(--c-deep); border: 1px solid var(--c-border); }
+.fgc-limits strong { display: block; font-family: var(--font-display); font-size: var(--fs-lg); color: var(--c-emerald); }
+.fgc-limits span { display: block; margin-top: var(--sp-1); font-size: var(--fs-xs); color: var(--c-text-3); line-height: 1.5; }
+
+.fgc-lists { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-5); margin-top: var(--sp-6); padding-top: var(--sp-5); border-top: 1px solid var(--c-border); }
+.fgc-lists__title { display: inline-flex; align-items: center; gap: 0.4rem; font-size: var(--fs-xs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-text-3); }
+.fgc-lists__title--yes { color: var(--c-emerald); }
+.fgc-lists ul { display: grid; gap: 0.5rem; margin-top: var(--sp-3); }
+.fgc-lists li { font-size: var(--fs-sm); }
+.fgc-lists a { color: var(--c-text); font-weight: 500; }
+.fgc-lists a:hover { color: var(--c-emerald); }
+.fgc-lists small { display: block; font-size: var(--fs-xs); color: var(--c-text-3); }
+
+/* ---------- Por objetivo ---------- */
+.goal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-4); }
+.goal-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--sp-5);
+  border-radius: var(--radius-lg);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+}
+.goal-card h3 { margin-top: var(--sp-4); font-size: var(--fs-md); }
+.goal-card p { margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--c-text-2); }
+.goal-card__products { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-top: auto; padding-top: var(--sp-5); }
+.goal-card__products .tag:hover { background: var(--c-emerald); color: #04140F; }
+.rf-disclaimer { margin-top: var(--sp-6); }
+
+/* ==========================================================================
+   Responsividade da Renda Fixa
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .rf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .goal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rf-table th:first-child, .rf-table td:first-child { padding-left: 0; min-width: 0; }
+}
+
+@media (max-width: 960px) {
+  .rf-grid, .rf-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tax-grid { grid-template-columns: minmax(0, 1fr); }
+  .return-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .filters { grid-template-columns: minmax(0, 1fr); padding: var(--sp-4); }
+  .chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--sp-4) * -1); padding-inline: var(--sp-4); scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex-shrink: 0; }
+  .ir-bars li { grid-template-columns: 1fr 3rem; gap: var(--sp-1) var(--sp-3); }
+  .ir-bars__track { grid-column: 1 / -1; grid-row: 2; }
+}
+
+@media (max-width: 520px) {
+  .rf-grid, .rf-grid--3, .goal-grid { grid-template-columns: minmax(0, 1fr); }
+  .fgc-limits, .fgc-lists { grid-template-columns: minmax(0, 1fr); }
+}

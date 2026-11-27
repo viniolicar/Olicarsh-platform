@@ -1,0 +1,118 @@
+/* ==========================================================================
+   OLICARSH — Responsividade
+   Breakpoints: 1200 · 1080 (menu móvel) · 960 · 720 · 520
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .nav__link { padding-inline: 0.6rem; }
+  .nav__link.is-active::after { left: 0.6rem; right: 0.6rem; }
+}
+
+/* ---------- Menu móvel ---------- */
+@media (max-width: 1080px) {
+  .nav { display: none; }
+  .nav-toggle { display: inline-flex; }
+}
+@media (min-width: 1081px) {
+  .mobile-nav { display: none; }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 960px) {
+  .hero__grid { grid-template-columns: minmax(0, 1fr); }
+  .hero__title { max-width: 16ch; }
+  .hero__visual { max-width: 560px; }
+  .hero__float { right: 16px; }
+
+  .indicator-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .quick-grid { grid-template-columns: repeat(2, 1fr); }
+  .quick-card, .quick-card--wide { grid-column: span 1; }
+  .quick-card:last-child { grid-column: 1 / -1; }
+
+  .calc { grid-template-columns: minmax(0, 1fr); }
+  .calc__inputs { grid-template-columns: 1fr 1fr; border-right: 0; border-bottom: 1px solid var(--c-border); }
+  .calc__assumptions { grid-column: 1 / -1; }
+
+  .content-grid { grid-template-columns: repeat(2, 1fr); }
+  .about { grid-template-columns: 1fr; }
+
+  .site-footer__grid { grid-template-columns: 1fr 1fr; gap: var(--sp-6); }
+  .site-footer__about { grid-column: 1 / -1; }
+}
+
+/* ---------- Celular grande ---------- */
+@media (max-width: 720px) {
+  :root { --header-h: 64px; }
+
+  .container { padding-inline: var(--sp-4); }
+  .section-row { flex-direction: column; align-items: flex-start; gap: var(--sp-4); }
+  .section-head { margin-bottom: var(--sp-6); }
+  .section-row { margin-bottom: var(--sp-6); }
+}
+
+/* ---------- Tabela vira lista de cards (abaixo de 1120px não cabem 8 colunas) ---------- */
+@media (max-width: 1120px) {
+  .data-table-wrap { background: transparent; border: 0; border-radius: 0; overflow: visible; }
+  .data-table thead { display: none; }
+  .data-table, .data-table tbody { display: block; }
+  .data-table tbody { display: grid; gap: var(--sp-3); }
+  .data-table tr {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-3) var(--sp-4);
+    padding: var(--sp-5);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-lg);
+    background: var(--c-surface);
+  }
+  .data-table td { display: block; padding: 0; border: 0; }
+  .data-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: var(--fs-xs);
+    color: var(--c-text-3);
+  }
+  .data-table td:first-child { grid-column: 1 / -1; padding-right: 40px; padding-bottom: var(--sp-3); border-bottom: 1px solid var(--c-border); }
+  .data-table td:first-child::before { display: none; }
+  .invest-table th:first-child, .invest-table td:first-child { padding-left: 0; min-width: 0; }
+  .invest-table__go { position: absolute; top: var(--sp-4); right: var(--sp-4); width: auto; }
+}
+@media (min-width: 721px) and (max-width: 1120px) {
+  .data-table tbody { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 720px) {
+  .calc__inputs { grid-template-columns: 1fr; padding: var(--sp-5); }
+  .calc__results { padding: var(--sp-5); }
+  .calc__summary { grid-template-columns: 1fr 1fr; gap: var(--sp-4); }
+  .calc__main { grid-column: 1 / -1; }
+
+  .cta-band { grid-template-columns: 1fr; }
+
+  .site-footer__bottom { flex-direction: column; }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 520px) {
+  .site-header__cta { display: none; }
+
+  .hero__actions .btn { width: 100%; }
+  .hero__trust { flex-direction: column; }
+  .hero__float { position: static; margin-top: var(--sp-3); }
+  .hero__visual .sim-preview__note { max-width: none; }
+  .sim-preview { padding: var(--sp-4); }
+
+  .indicator-grid { grid-template-columns: 1fr; }
+  .indicator { padding: var(--sp-4) var(--sp-5); }
+  .indicator__value { margin-top: var(--sp-4); }
+
+  .quick-grid, .content-grid { grid-template-columns: 1fr; }
+  .quick-card:last-child { grid-column: auto; }
+
+  .cta-band__actions .btn { width: 100%; }
+
+  .site-footer__grid { grid-template-columns: 1fr; }
+}

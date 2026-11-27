@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Renda Variável · Olicarsh</title>
+    <meta name="description" content="Ações, fundos imobiliários, ETFs, BDRs e REITs explicados: como funcionam, como geram retorno, riscos, indicadores e tributação.">
+    <meta name="theme-color" content="#071C16">
+    <meta property="og:title" content="Renda Variável · Olicarsh">
+    <meta property="og:description" content="Ações, fundos imobiliários, ETFs, BDRs e REITs explicados: como funcionam, como geram retorno, riscos, indicadores e tributação.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg?v=1795808557">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+
+    <link rel="stylesheet" href="assets/css/style.css?v=1795809671">
+    <link rel="stylesheet" href="assets/css/components.css?v=1795810395">
+        <link rel="stylesheet" href="assets/css/detail.css?v=1795810467">
+        <link rel="stylesheet" href="assets/css/pages/renda-variavel.css?v=1795810394">
+        <link rel="stylesheet" href="assets/css/responsive.css?v=1795809092">
+
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="renda-variavel">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header" data-header>
+    <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+            <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="omc4d565b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="omc4d565a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#omc4d565b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#omc4d565b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#omc4d565b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#omc4d565a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>            <span class="brand-word">olica<span>rsh</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+                        <a class="nav__link" href="index.html">Início</a>
+                        <a class="nav__link" href="renda-fixa.html">Renda Fixa</a>
+                        <a class="nav__link is-active" href="renda-variavel.html" aria-current="page">Renda Variável</a>
+                        <a class="nav__link" href="criptomoedas.html">Criptomoedas</a>
+                        <a class="nav__link" href="calculadora.html">Calculadora</a>
+                        <a class="nav__link" href="aprenda.html">Aprenda</a>
+                        <a class="nav__link" href="mercado.html">Mercado</a>
+                    </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--primary btn--sm site-header__cta" href="index.html#simulador">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
+                <span class="icon-open"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span>
+                <span class="icon-close"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal (móvel)" data-mobile-nav>
+        <a class="mobile-nav__link" href="index.html">
+        Início <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="renda-fixa.html">
+        Renda Fixa <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link is-active" href="renda-variavel.html" aria-current="page">
+        Renda Variável <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="criptomoedas.html">
+        Criptomoedas <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="calculadora.html">
+        Calculadora <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="aprenda.html">
+        Aprenda <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="mobile-nav__link" href="mercado.html">
+        Mercado <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>    </a>
+        <a class="btn btn--primary btn--lg mobile-nav__cta" href="index.html#simulador"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> Simular rendimentos</a>
+    <p class="mobile-nav__note">Conteúdo educativo. O Olicarsh não é corretora e não recomenda investimentos.</p>
+</nav>
+
+<main id="conteudo">
+
+<!-- ============================== CABEÇALHO ============================== -->
+<section class="page-hero hub-hero">
+    <div class="container hub-hero__grid">
+        <div>
+            <nav class="breadcrumb" aria-label="Você está em">
+                <a href="index.html">Início</a> <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg> <span aria-current="page">Renda Variável</span>
+            </nav>
+            <span class="eyebrow"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg> Investimentos</span>
+            <h1 class="page-hero__title hub-hero__title">Renda Variável</h1>
+            <p class="page-hero__lead">Ações, fundos imobiliários, ETFs, BDRs e REITs: entenda como cada um funciona, de onde vem o retorno, quais indicadores observar e como é a tributação.</p>
+
+            <ul class="hub-stats">
+                <li><strong class="num">5</strong><span>categorias explicadas</span></li>
+                <li><strong class="num">D+2</strong><span>prazo de liquidação na B3</span></li>
+                <li><strong class="num">R$ 20 mil</strong><span>isenção mensal em vendas de ações</span></li>
+            </ul>
+        </div>
+
+        <aside class="explainer">
+            <span class="eyebrow">Fixa ou variável?</span>
+            <div class="vs">
+                <div>
+                    <span class="vs__label">Renda fixa</span>
+                    <p>Você <strong>empresta</strong> dinheiro e as regras de remuneração são conhecidas na aplicação.</p>
+                </div>
+                <div>
+                    <span class="vs__label vs__label--accent">Renda variável</span>
+                    <p>Você <strong>compra uma participação</strong> e o retorno depende do desempenho do ativo.</p>
+                </div>
+            </div>
+            <p class="explainer__foot"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Na renda variável não há garantia de retorno nem cobertura do FGC.</p>
+        </aside>
+    </div>
+
+    <div class="container">
+        <nav class="subnav" aria-label="Seções da página">
+            <a href="#conceitos">Antes de começar</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#comparativo">Comparativo</a>
+            <a href="#como-investir">Como investir</a>
+            <a href="#impostos">Impostos</a>
+        </nav>
+    </div>
+</section>
+
+<!-- ============================== CONCEITOS ============================== -->
+<section class="section section--tight" id="conceitos" aria-labelledby="conceitos-title">
+    <div class="container">
+        <header class="section-head">
+            <span class="eyebrow">Antes de começar</span>
+            <h2 class="section-title" id="conceitos-title">Quatro ideias para entender a bolsa</h2>
+            <p class="section-lead">Renda variável pode multiplicar o patrimônio no longo prazo, mas exige entender como os preços se comportam.</p>
+        </header>
+        <div class="concept-grid">
+                        <article class="concept reveal">
+                <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+                <h3>Volatilidade</h3>
+                <p>Os preços mudam todos os dias, conforme oferta e demanda. Quedas de 20% ou mais em poucos meses fazem parte do jogo.</p>
+            </article>
+                        <article class="concept reveal">
+                <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                <h3>Horizonte longo</h3>
+                <p>Dinheiro que pode ser necessário em breve não deveria estar em renda variável. O tempo ajuda a diluir as oscilações.</p>
+            </article>
+                        <article class="concept reveal">
+                <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
+                <h3>Diversificação</h3>
+                <p>Distribuir o dinheiro entre vários ativos e setores reduz o impacto de um resultado ruim isolado.</p>
+            </article>
+                        <article class="concept reveal">
+                <span class="icon-box icon-box--muted"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+                <h3>Risco e retorno</h3>
+                <p>O potencial de ganho maior vem junto com a possibilidade de perda. Não existe retorno garantido.</p>
+            </article>
+                    </div>
+    </div>
+</section>
+
+<!-- ============================== CATEGORIAS ============================== -->
+<section class="section section--alt" id="categorias" aria-labelledby="categorias-title">
+    <div class="container">
+        <header class="section-head">
+            <span class="eyebrow">Categorias</span>
+            <h2 class="section-title" id="categorias-title">Escolha o que você quer entender</h2>
+            <p class="section-lead">Cada categoria tem uma página com explicação, exemplos, indicadores, riscos e tributação.</p>
+        </header>
+        <div class="rv-grid">
+            <article class="card card--link rv-card reveal">
+    <div class="rv-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+        <span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span>    </div>
+    <h3 class="rv-card__title"><a class="stretched-link" href="renda-variavel-acoes.html">Ações</a></h3>
+    <p class="rv-card__full">Participação no capital de empresas listadas na B3</p>
+    <p class="rv-card__text">Ao comprar uma ação, você se torna sócio de uma empresa e participa dos lucros e da valorização dela.</p>
+    <dl class="rv-card__facts">
+        <div><dt>Como ganha</dt><dd>Dividendos, JCP e valorização</dd></div>
+        <div><dt>Onde negocia</dt><dd>B3</dd></div>
+        <div><dt>Exposição ao câmbio</dt><dd>Não</dd></div>
+    </dl>
+    <span class="link-arrow rv-card__more" aria-hidden="true">Entender Ações <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rv-card reveal">
+    <div class="rv-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
+        <span class="risk risk--3" title="Risco: Médio"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Médio</span></span>    </div>
+    <h3 class="rv-card__title"><a class="stretched-link" href="renda-variavel-fiis.html">Fundos Imobiliários</a></h3>
+    <p class="rv-card__full">FIIs: cotas de fundos que investem no mercado imobiliário</p>
+    <p class="rv-card__text">Você investe em imóveis e títulos imobiliários comprando cotas na bolsa e recebe rendimentos, geralmente todo mês.</p>
+    <dl class="rv-card__facts">
+        <div><dt>Como ganha</dt><dd>Rendimentos mensais e valorização</dd></div>
+        <div><dt>Onde negocia</dt><dd>B3</dd></div>
+        <div><dt>Exposição ao câmbio</dt><dd>Não</dd></div>
+    </dl>
+    <span class="link-arrow rv-card__more" aria-hidden="true">Entender Fundos Imobiliários <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rv-card reveal">
+    <div class="rv-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
+        <span class="risk risk--3" title="Risco: Médio"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Médio</span></span>    </div>
+    <h3 class="rv-card__title"><a class="stretched-link" href="renda-variavel-etfs.html">ETFs</a></h3>
+    <p class="rv-card__full">Fundos de índice negociados em bolsa</p>
+    <p class="rv-card__text">Com um único código, você investe em uma cesta de ativos que replica um índice, como o Ibovespa ou o S&amp;P 500.</p>
+    <dl class="rv-card__facts">
+        <div><dt>Como ganha</dt><dd>Valorização do índice</dd></div>
+        <div><dt>Onde negocia</dt><dd>B3</dd></div>
+        <div><dt>Exposição ao câmbio</dt><dd>Depende do índice</dd></div>
+    </dl>
+    <span class="link-arrow rv-card__more" aria-hidden="true">Entender ETFs <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rv-card reveal">
+    <div class="rv-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+        <span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span>    </div>
+    <h3 class="rv-card__title"><a class="stretched-link" href="renda-variavel-bdrs.html">BDRs</a></h3>
+    <p class="rv-card__full">Certificados de empresas estrangeiras negociados no Brasil</p>
+    <p class="rv-card__text">Invista em empresas como Apple e Microsoft pela B3, em reais, sem abrir conta no exterior.</p>
+    <dl class="rv-card__facts">
+        <div><dt>Como ganha</dt><dd>Valorização, câmbio e dividendos</dd></div>
+        <div><dt>Onde negocia</dt><dd>B3</dd></div>
+        <div><dt>Exposição ao câmbio</dt><dd>Sim, acompanha o dólar</dd></div>
+    </dl>
+    <span class="link-arrow rv-card__more" aria-hidden="true">Entender BDRs <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+<article class="card card--link rv-card reveal">
+    <div class="rv-card__head">
+        <span class="icon-box"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
+        <span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span>    </div>
+    <h3 class="rv-card__title"><a class="stretched-link" href="renda-variavel-reits.html">REITs</a></h3>
+    <p class="rv-card__full">Fundos imobiliários internacionais (Real Estate Investment Trusts)</p>
+    <p class="rv-card__text">O equivalente aos FIIs nos Estados Unidos e em outros países: empresas que possuem imóveis e distribuem a maior parte do lucro.</p>
+    <dl class="rv-card__facts">
+        <div><dt>Como ganha</dt><dd>Dividendos, valorização e câmbio</dd></div>
+        <div><dt>Onde negocia</dt><dd>Bolsas no exterior (ou via BDRs e ETFs)</dd></div>
+        <div><dt>Exposição ao câmbio</dt><dd>Sim, em dólar</dd></div>
+    </dl>
+    <span class="link-arrow rv-card__more" aria-hidden="true">Entender REITs <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+</article>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== COMPARATIVO ============================== -->
+<section class="section" id="comparativo" aria-labelledby="comparativo-title">
+    <div class="container">
+        <header class="section-head">
+            <span class="eyebrow">Comparativo</span>
+            <h2 class="section-title" id="comparativo-title">As categorias lado a lado</h2>
+            <p class="section-lead">Onde cada uma é negociada, como gera retorno, quanto oscila e como é tributada.</p>
+        </header>
+
+        <div class="data-table-wrap reveal">
+            <table class="data-table rv-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Categoria</th>
+                        <th scope="col">Como ganha</th>
+                        <th scope="col">Onde negocia</th>
+                        <th scope="col">Câmbio</th>
+                        <th scope="col">IR sobre rendimentos</th>
+                        <th scope="col">IR sobre ganho</th>
+                        <th scope="col">Risco</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                        <tr>
+                        <td data-label="Categoria">
+                            <a class="rv-table__name" href="renda-variavel-acoes.html">
+                                <strong>Ações</strong>
+                                <span>Participação no capital de empresas listadas na B3</span>
+                            </a>
+                        </td>
+                        <td data-label="Como ganha">Dividendos, JCP e valorização</td>
+                        <td data-label="Onde negocia">B3</td>
+                        <td data-label="Câmbio">Não</td>
+                        <td data-label="IR sobre rendimentos">Dividendos isentos (com exceções)</td>
+                        <td data-label="IR sobre ganho">15%, isento até R$ 20 mil/mês em vendas</td>
+                        <td data-label="Risco"><span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span></td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Categoria">
+                            <a class="rv-table__name" href="renda-variavel-fiis.html">
+                                <strong>Fundos Imobiliários</strong>
+                                <span>FIIs: cotas de fundos que investem no mercado imobiliário</span>
+                            </a>
+                        </td>
+                        <td data-label="Como ganha">Rendimentos mensais e valorização</td>
+                        <td data-label="Onde negocia">B3</td>
+                        <td data-label="Câmbio">Não</td>
+                        <td data-label="IR sobre rendimentos">Rendimentos isentos para PF (com requisitos)</td>
+                        <td data-label="IR sobre ganho">20%, sem isenção</td>
+                        <td data-label="Risco"><span class="risk risk--3" title="Risco: Médio"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Médio</span></span></td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Categoria">
+                            <a class="rv-table__name" href="renda-variavel-etfs.html">
+                                <strong>ETFs</strong>
+                                <span>Fundos de índice negociados em bolsa</span>
+                            </a>
+                        </td>
+                        <td data-label="Como ganha">Valorização do índice</td>
+                        <td data-label="Onde negocia">B3</td>
+                        <td data-label="Câmbio">Depende do índice</td>
+                        <td data-label="IR sobre rendimentos">Em geral reinvestem os proventos</td>
+                        <td data-label="IR sobre ganho">15% (ações) ou tabela própria (renda fixa)</td>
+                        <td data-label="Risco"><span class="risk risk--3" title="Risco: Médio"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span><span class="risk__bar"></span></span><span class="risk__label">Médio</span></span></td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Categoria">
+                            <a class="rv-table__name" href="renda-variavel-bdrs.html">
+                                <strong>BDRs</strong>
+                                <span>Certificados de empresas estrangeiras negociados no Brasil</span>
+                            </a>
+                        </td>
+                        <td data-label="Como ganha">Valorização, câmbio e dividendos</td>
+                        <td data-label="Onde negocia">B3</td>
+                        <td data-label="Câmbio">Sim, acompanha o dólar</td>
+                        <td data-label="IR sobre rendimentos">Dividendos tributáveis</td>
+                        <td data-label="IR sobre ganho">15%, sem isenção</td>
+                        <td data-label="Risco"><span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span></td>
+                    </tr>
+                                        <tr>
+                        <td data-label="Categoria">
+                            <a class="rv-table__name" href="renda-variavel-reits.html">
+                                <strong>REITs</strong>
+                                <span>Fundos imobiliários internacionais (Real Estate Investment Trusts)</span>
+                            </a>
+                        </td>
+                        <td data-label="Como ganha">Dividendos, valorização e câmbio</td>
+                        <td data-label="Onde negocia">Bolsas no exterior (ou via BDRs e ETFs)</td>
+                        <td data-label="Câmbio">Sim, em dólar</td>
+                        <td data-label="IR sobre rendimentos">Retenção de 30% nos EUA + 15% no Brasil</td>
+                        <td data-label="IR sobre ganho">15% (aplicações no exterior)</td>
+                        <td data-label="Risco"><span class="risk risk--4" title="Risco: Alto"><span class="risk__bars" aria-hidden="true"><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar is-on"></span><span class="risk__bar"></span></span><span class="risk__label">Alto</span></span></td>
+                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+        <p class="table-footnote"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Características gerais de cada categoria. O risco de cada ativo varia: uma ação de empresa grande e estável oscila menos que a de uma empresa pequena.</p>
+    </div>
+</section>
+
+<!-- ============================== COMO INVESTIR ============================== -->
+<section class="section section--alt" id="como-investir" aria-labelledby="como-investir-title">
+    <div class="container how-grid">
+        <header class="section-head">
+            <span class="eyebrow">Como investir</span>
+            <h2 class="section-title" id="como-investir-title">Do cadastro à primeira compra</h2>
+            <p class="section-lead">Ações, FIIs, ETFs e BDRs são comprados da mesma forma, pela corretora. REITs podem exigir uma conta no exterior.</p>
+        </header>
+                <ol class="steps">
+                        <li><span class="steps__num num">1</span><div><h3>Abra conta em uma corretora</h3><p>Instituições autorizadas pela CVM e pelo Banco Central dão acesso à bolsa.</p></div></li>
+                        <li><span class="steps__num num">2</span><div><h3>Transfira o dinheiro</h3><p>O saldo fica na corretora, em seu nome, pronto para as ordens de compra.</p></div></li>
+                        <li><span class="steps__num num">3</span><div><h3>Envie a ordem pelo home broker</h3><p>Escolha o código do ativo, a quantidade e o preço durante o pregão.</p></div></li>
+                        <li><span class="steps__num num">4</span><div><h3>Acompanhe e declare</h3><p>Os ativos ficam registrados na B3 em seu CPF. Lucros e rendimentos precisam ser declarados no IR.</p></div></li>
+                    </ol>
+            </div>
+</section>
+
+<!-- ============================== IMPOSTOS ============================== -->
+<section class="section" id="impostos" aria-labelledby="impostos-title">
+    <div class="container">
+        <header class="section-head">
+            <span class="eyebrow">Impostos</span>
+            <h2 class="section-title" id="impostos-title">Resumo da tributação</h2>
+            <p class="section-lead">Na renda variável, o imposto sobre lucros é calculado e pago pelo próprio investidor, via DARF, até o último dia útil do mês seguinte à venda.</p>
+        </header>
+
+        <div class="tax-cards">
+                        <a class="tax-card reveal" href="renda-variavel-acoes.html#tributacao">
+                <span class="tax-card__name"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg> Ações</span>
+                <dl>
+                    <div><dt>Rendimentos</dt><dd>Dividendos isentos (com exceções)</dd></div>
+                    <div><dt>Ganho na venda</dt><dd>15%, isento até R$ 20 mil/mês em vendas</dd></div>
+                </dl>
+            </a>
+                        <a class="tax-card reveal" href="renda-variavel-fiis.html#tributacao">
+                <span class="tax-card__name"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg> Fundos Imobiliários</span>
+                <dl>
+                    <div><dt>Rendimentos</dt><dd>Rendimentos isentos para PF (com requisitos)</dd></div>
+                    <div><dt>Ganho na venda</dt><dd>20%, sem isenção</dd></div>
+                </dl>
+            </a>
+                        <a class="tax-card reveal" href="renda-variavel-etfs.html#tributacao">
+                <span class="tax-card__name"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg> ETFs</span>
+                <dl>
+                    <div><dt>Rendimentos</dt><dd>Em geral reinvestem os proventos</dd></div>
+                    <div><dt>Ganho na venda</dt><dd>15% (ações) ou tabela própria (renda fixa)</dd></div>
+                </dl>
+            </a>
+                        <a class="tax-card reveal" href="renda-variavel-bdrs.html#tributacao">
+                <span class="tax-card__name"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> BDRs</span>
+                <dl>
+                    <div><dt>Rendimentos</dt><dd>Dividendos tributáveis</dd></div>
+                    <div><dt>Ganho na venda</dt><dd>15%, sem isenção</dd></div>
+                </dl>
+            </a>
+                        <a class="tax-card reveal" href="renda-variavel-reits.html#tributacao">
+                <span class="tax-card__name"><svg class="icon icon--sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg> REITs</span>
+                <dl>
+                    <div><dt>Rendimentos</dt><dd>Retenção de 30% nos EUA + 15% no Brasil</dd></div>
+                    <div><dt>Ganho na venda</dt><dd>15% (aplicações no exterior)</dd></div>
+                </dl>
+            </a>
+                    </div>
+
+        <div class="notice rv-disclaimer">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>            <p>O Olicarsh não recomenda investimentos. As informações desta página são educativas e descrevem características gerais. Regras tributárias mudam com frequência: confira a legislação vigente ou consulte um contador antes de declarar.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== CTA ============================== -->
+<section class="section section--tight">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div class="cta-band__mark" aria-hidden="true"><svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om1564b1b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om1564b1a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om1564b1b)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om1564b1b)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om1564b1b)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om1564b1a)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg></div>
+            <div class="cta-band__content">
+                <h2>Ainda montando a base?</h2>
+                <p>Antes da renda variável, vale ter uma reserva de emergência em renda fixa.</p>
+            </div>
+            <div class="cta-band__actions">
+                <a class="btn btn--primary btn--lg" href="renda-fixa.html">Conhecer a renda fixa <svg class="icon icon--move" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a class="btn btn--secondary btn--lg" href="index.html#simulador">Simular rendimentos</a>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__grid">
+            <div class="site-footer__about">
+                <a class="brand" href="index.html" aria-label="Olicarsh — página inicial">
+                    <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><defs><linearGradient id="om8732aab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FDB98"/><stop offset="1" stop-color="#11975F"/></linearGradient><linearGradient id="om8732aaa" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E7A4E" stop-opacity=".2"/><stop offset=".55" stop-color="#19C784"/><stop offset="1" stop-color="#8DE4B5"/></linearGradient></defs><path fill="url(#om8732aab)" d="M11 22.6 18 19.4V31.2Q14.6 31.9 11 32.4Z"/><path fill="url(#om8732aab)" d="M20.4 17.6 27.4 14.2V28.4Q24 29.8 20.4 30.7Z"/><path fill="url(#om8732aab)" d="M29.8 12.4 36.8 8.9V24Q33.6 26 29.8 27.4Z"/><path fill="url(#om8732aaa)" d="M2 35.6C17 35.6 33 30 41 20.5 43.6 17.4 43 14.4 39.6 13.2 44.8 13.6 46.6 17.2 43.4 21.4 36 31 18.6 36.4 2 35.6Z"/></svg>                    <span class="brand-word">olica<span>rsh</span></span>
+                </a>
+                <p>Entenda o dinheiro. Construa seu futuro. Educação financeira, ferramentas de simulação e indicadores do mercado em um só lugar.</p>
+            </div>
+
+                        <div>
+                <h3 class="site-footer__title">Investimentos</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="renda-fixa.html">Renda Fixa</a></li>
+                                        <li><a href="renda-variavel.html">Renda Variável</a></li>
+                                        <li><a href="criptomoedas.html">Criptomoedas</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Ferramentas</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="calculadora.html">Calculadora de rendimentos</a></li>
+                                        <li><a href="mercado.html">Indicadores do mercado</a></li>
+                                    </ul>
+            </div>
+                        <div>
+                <h3 class="site-footer__title">Aprender</h3>
+                <ul class="site-footer__links">
+                                        <li><a href="aprenda.html">Biblioteca de conteúdos</a></li>
+                                        <li><a href="aprenda.html#iniciante">Trilha para iniciantes</a></li>
+                                    </ul>
+            </div>
+                    </div>
+
+        <p class="site-footer__disclaimer">
+            O Olicarsh é uma plataforma exclusivamente educacional e informativa. Não é instituição financeira nem corretora,
+            não recebe recursos de usuários e não executa operações. Os conteúdos e simulações não constituem recomendação
+            de investimento. Rentabilidade passada não é garantia de rentabilidade futura. Antes de investir, avalie seus
+            objetivos, seu perfil e consulte as informações oficiais de cada produto.
+        </p>
+
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 Olicarsh. Todos os direitos reservados.</span>
+            <span>Feito para quem quer entender o próprio dinheiro.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js?v=1795808558" defer></script>
+</body>
+</html>

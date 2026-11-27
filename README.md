@@ -112,3 +112,16 @@ Tipografia: **Manrope** em títulos e na marca, **Inter** no texto. Números usa
 - [x] **Fase 1:** identidade visual, estrutura, navegação, componentes e página inicial
 - [ ] **Fase 2:** ~~Renda Fixa~~ → ~~Renda Variável~~ (concluídas) → Criptomoedas → Calculadora → Aprenda → Mercado
 - [ ] **Fase 3:** MySQL, autenticação, favoritos, histórico, carteira simulada, metas e APIs de mercado
+
+---
+
+## Versão estática (GitHub Pages)
+
+O GitHub Pages não executa PHP. Para gerar a versão em HTML na pasta `docs/`:
+
+```powershell
+C:
+mpp\php\php.exe tools/build-static.php
+```
+
+No GitHub: Settings → Pages → Branch `main`, pasta `/docs`.
